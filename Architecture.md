@@ -33,3 +33,9 @@ Object-Oriented paradigm eases the aggregation of business entities data and fun
 ### SOA (Service Oriented Architecture)
 
 By separating and defining responsibilities in components, each component functionality can now be consumed as a service
+
+## Component structure
+
+IPED structure can easily be viewed in UML using a components diagram with application granularity
+
+![APPLICATION_COMPONENTS_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/APPLICATION_COMPONENTS_DIAGRAM.jpg)
