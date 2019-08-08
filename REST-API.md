@@ -11,9 +11,9 @@ Produced functionalities can be found in the table below. Consumers can only int
 
 |Verb|URI|Description|
 |----|---|-----------|
-|GET|[/schools](restapi/schools.md)|Retrieves available schools|
-|POST|[/schools](restapi/schools.md)|Creates a new school|
-|GET|[/schools/:id](restapi/schools.md)|Retrieves detailed information about a school|
+|GET|[/schools](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#available-schools)|Retrieves available schools|
+|POST|[/schools](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#create-a-new-school)|Creates a new school|
+|GET|[/schools/:id](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#detailed-school-information)|Retrieves detailed information about a school|
 |GET|[/schools/:id/canteens](restapi/canteens.md)|Retrieves school available canteens|
 |POST|[/schools/:id/canteens](restapi/canteens.md)|Creates a new school canteen|
 |GET|[/schools/:id/canteens/:id](restapi/canteens.md)|Retrieves detailed information about a school canteen|
