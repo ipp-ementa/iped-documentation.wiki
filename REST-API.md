@@ -13,12 +13,12 @@ Produced functionalities can be found in the table below. Consumers can only int
 |----|---|-----------|
 |GET|[/schools](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#available-schools)|Retrieves available schools|
 |POST|[/schools](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#create-a-new-school)|Creates a new school|
-|GET|[/schools/:id](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#detailed-school-information)|Retrieves detailed information about a school|
+|GET|[/schools/:id](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#detailed-school-information)|Retrieves detailed information of a school|
 |GET|[/schools/:id/canteens](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#available-canteens)|Retrieves school available canteens|
 |POST|[/schools/:id/canteens](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#create-a-new-canteen)|Creates a new school canteen|
-|GET|[/schools/:id/canteens/:id](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#detailed-canteen-information)|Retrieves detailed information about a school canteen|
+|GET|[/schools/:id/canteens/:id](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#detailed-canteen-information)|Retrieves detailed information of a school canteen|
 |GET|[/schools/:id/canteens/:id/menus](restapi/menus.md)|Retrieves available school canteen menus|
 |POST|[/schools/:id/canteens/:id/menus](restapi/menus.md)|Creates a new school canteen menu|
-|GET|[/schools/:id/canteens/:id/menus/:id](restapi/menus.md)|Retrieves detailed information about a school canteen menu|
+|GET|[/schools/:id/canteens/:id/menus/:id](restapi/menus.md)|Retrieves detailed information of a school canteen menu|
 |GET|[/schools/:id/canteens/:id/menus/:id/dishes](restapi/dishes.md)|Retrieves available school canteen menu dishes|
-|GET|[/schools/:id/canteens/:id/menus/:id/dishes/:id](restapi/dishes.md)|Retrieves detailed information about a school canteen menu dish|
+|GET|[/schools/:id/canteens/:id/menus/:id/dishes/:id](restapi/dishes.md)|Retrieves detailed information of a school canteen menu dish|
