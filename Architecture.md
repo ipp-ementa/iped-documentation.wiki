@@ -34,6 +34,23 @@ Object-Oriented paradigm eases the aggregation of business entities data and fun
 
 By separating and defining responsibilities in components, each component functionality can now be consumed as a service
 
+## Cross-Cutting Concerns
+
+After analyzing possible cross-cutting concerns, it was concluded that most of the concerns are responsibility of the framework. Yet the following concerns were also considered responsibility of IPED.
+
+### Caching
+
+The use of caching mechanisms could be beneficial as most collections and resources don't change often (e.g. schools and canteens), resulting in faster responses to consumers.
+
+### Exception Management
+
+Custom exceptions thrown in `models` and catched in `controllers` helps alerting the consumers of certain errors that occurred, as the message to inform the consumer is responsibility of the controller. Uncaught exceptions in controllers should be handled by the framework, which results in a `500 - Internal Server Error` to the consumer.
+
+### Logging and Instrumentation
+
+Crashes, exceptions and errors should be logged for continuous analysis in order to provide bug-free software.
+
+
 ## Component structure
 
 IPED structure can easily be viewed in UML using a components diagram with application granularity
