@@ -39,3 +39,18 @@ By separating and defining responsibilities in components, each component functi
 IPED structure can easily be viewed in UML using a components diagram with application granularity
 
 ![APPLICATION_COMPONENTS_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/APPLICATION_COMPONENTS_DIAGRAM.jpg)
+
+## Logical View
+
+The UML class diagram below illustrates how IPED models are structured and behave between themselves
+
+![MODELS_CLASS_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/MODELS_CLASS_DIAGRAM.jpg)
+
+## Process View
+
+The following UML sequence diagrams represent a generic flow of a GET and POST functionality respectively
+
+![GENERIC_GET_PROCESS_VIEW_SEQUENCE_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/GENERIC_GET_PROCESS_VIEW_SEQUENCE_DIAGRAM.jpg)
+
+
+![GENERIC_POST_PROCESS_VIEW_SEQUENCE_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/GENERIC_POST_PROCESS_VIEW_SEQUENCE_DIAGRAM.jpg)
