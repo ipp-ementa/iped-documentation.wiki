@@ -14,7 +14,7 @@ Produced functionalities can be found in the table below. Consumers can only int
 |GET|[/schools](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#available-schools)|Retrieves available schools|
 |POST|[/schools](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#create-a-new-school)|Creates a new school|
 |GET|[/schools/:id](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/schools.md#detailed-school-information)|Retrieves detailed information of a school|
-|GET|[/schools/:id/canteens](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#available-canteens)|Retrieves the canteens provided by a school|
+|GET|[/schools/:id/canteens](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#available-canteens)|Retrieves the canteens offered by a school|
 |POST|[/schools/:id/canteens](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#create-a-new-canteen)|Creates a new canteen|
 |GET|[/schools/:id/canteens/:id](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/canteens.md#detailed-canteen-information)|Retrieves detailed information of a canteen|
 |GET|[/schools/:id/canteens/:id/menus](https://github.com/ipp-ementa/iped-documentation/blob/master/documentation/rest_api/menus.md#available-menus)|Retrieves the menus that are currently available on the canteen|
