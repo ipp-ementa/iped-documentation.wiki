@@ -6,6 +6,14 @@ Being the core component, IPED has the responsibility to produce functionalities
 
 Even though IPED only produces information accessors, it was opted to produce the functionalities in the form of a **REST** API, as it's a clean way to understand and retrieve entities information.
 
+## Architectural Pattern
+
+MVC architectural pattern was opted to use as it separates produced functionalities responsibilities in three different components defined above:
+
+- **Model**, which aggregates data and business logic
+- **View**, which consumes models data and transforms them in well-defined data structures with defined responsibilities
+- **Controller**, which handles clients requests, consumes models functionalities and finally replies to requests with views
+
 ## Architectural Styles
 
 IPED architecture is defined by the following styles
@@ -17,8 +25,6 @@ By producing a REST API, IPED allows clients to consume it's functionalities thr
 ### Component-Based
 
 Even in application granularity, IPED separates set of responsibilities in components, which improves readability, developing and testing
-
-### MVC (Model-View-Controller)
 
 MVC style was opted to use as it separates produced functionalities responsibilities in three different components defined above:
 
