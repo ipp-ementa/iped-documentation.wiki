@@ -63,7 +63,7 @@ IPED structure can easily be viewed in UML using a components diagram with appli
 
 The UML class diagram below illustrates how IPED models are structured and behave between themselves
 
-![MODELS_CLASS_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/MODELS_CLASS_DIAGRAM.jpg)
+![MODELS_CLASS_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/MODELS_CLASS_DIAGRAM.png)
 
 ## Process View
 
