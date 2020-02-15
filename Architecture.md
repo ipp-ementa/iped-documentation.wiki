@@ -36,10 +36,6 @@ MVC style was opted to use as it separates produced functionalities responsibili
 
 Object-Oriented paradigm eases the aggregation of business entities data and functionalities in objects, preserving the defined responsibilities
 
-### SOA (Service Oriented Architecture)
-
-By separating and defining responsibilities in components, each component functionality can now be consumed as a service
-
 ## Cross-Cutting Concerns
 
 After analyzing possible cross-cutting concerns, it was concluded that most of the concerns are responsibility of the framework. Yet the following concerns were also considered responsibility of IPED.
