@@ -57,7 +57,7 @@ Crashes, exceptions and errors should be logged for continuous analysis in order
 
 IPED structure can easily be viewed in UML using a components diagram with application granularity
 
-![APPLICATION_COMPONENTS_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/APPLICATION_COMPONENTS_DIAGRAM.jpg)
+![APPLICATION_COMPONENTS_DIAGRAM](https://raw.githubusercontent.com/ipp-ementa/iped-documentation/master/documentation/application_architecture/APPLICATION_COMPONENTS_DIAGRAM.png)
 
 ## Models Structure
 
